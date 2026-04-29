@@ -1,1 +1,6 @@
+ HEAD
 mainの変更 
+Aチームの変更 
+feature/edit-A
+
+最終的な内容
